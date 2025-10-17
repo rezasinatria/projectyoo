@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrasi - Gunung Slamet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/registrasi.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="index.html">Gunung Slamet</a>
+        </div>
+        <div class="nav-menu-center" id="nav-menu-center">
+          <a href="index.html" class="nav-link">Beranda</a>
+          <a href="simaksi.html" class="nav-link">Simaksi</a>
+          <a href="panduan-booking.html" class="nav-link">Panduan Booking</a>
+        </div>
+        <div class="nav-menu-right">
+          <a href="registrasi.html" class="nav-btn nav-btn-outline active"
+            >Registrasi</a
+          >
+          <a href="#" class="nav-btn nav-btn-primary">Sign Up</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Registrasi Content -->
+    <main class="registrasi-main">
+      <div class="container">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span>></span>
+          <span class="current">Registrasi</span>
+        </div>
+
+        <!-- Form Section -->
+        <div class="registrasi-container">
+          <div class="registrasi-header">
+            <h1>REGISTRASI</h1>
+          </div>
+
+          <form class="registrasi-form">
+            <!-- Kewarganegaraan Section -->
+            <div class="form-section">
+              <h2>Jenis Kewarganegaraan *</h2>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="kewarganegaraan"
+                    value="WNI"
+                    checked
+                  />
+                  <span class="radio-custom"></span>
+                  WNI
+                </label>
+              </div>
+            </div>
+
+            <!-- Jenis Identitas Section -->
+            <div class="form-section">
+              <h2>Jenis Identitas *</h2>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="jenis_identitas"
+                    value="KTP"
+                    checked
+                  />
+                  <span class="radio-custom"></span>
+                  KTP
+                </label>
+              </div>
+            </div>
+
+            <!-- Data Pribadi Section -->
+            <div class="form-grid">
+              <!-- Left Column -->
+              <div class="form-column">
+                <div class="form-group">
+                  <label for="nama_lengkap">Nama Lengkap *</label>
+                  <input
+                    type="text"
+                    id="nama_lengkap"
+                    name="nama_lengkap"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="lampiran_ktp">Lampiran Identitas KTP *</label>
+                  <div class="file-upload">
+                    <input
+                      type="file"
+                      id="lampiran_ktp"
+                      name="lampiran_ktp"
+                      accept=".jpg,.jpeg,.png,.pdf"
+                      required
+                    />
+                    <label for="lampiran_ktp" class="file-label">
+                      <span class="file-text"
+                        >Choose File | No file chosen</span
+                      >
+                    </label>
+                  </div>
+                  <small class="file-info"
+                    >Silahkan lampiran file gambar berformat .jpg / .png</small
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="nomor_ktp">Nomor KTP *</label>
+                  <input type="text" id="nomor_ktp" name="nomor_ktp" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="tanggal_lahir">Tanggal Lahir *</label>
+                  <input
+                    type="date"
+                    id="tanggal_lahir"
+                    name="tanggal_lahir"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="no_telepon">No. Telepon *</label>
+                  <input
+                    type="tel"
+                    id="no_telepon"
+                    name="no_telepon"
+                    required
+                  />
+                  <small class="input-info"
+                    >Gunakan No. Telepon yang terkoneksi dengan WhatsApp</small
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="no_telepon_darurat">No. Telepon Darurat *</label>
+                  <input
+                    type="tel"
+                    id="no_telepon_darurat"
+                    name="no_telepon_darurat"
+                    required
+                  />
+                  <small class="input-info">Tulis 08/2004 / 8/2004</small>
+                  <small class="input-info"
+                    >*Silahkan diisi dengan No. Telepon Orang Tua /
+                    Kerabat</small
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                  <small class="input-info">Pastikan Email Anda Valid</small>
+                </div>
+              </div>
+
+              <!-- Right Column -->
+              <div class="form-column">
+                <div class="form-group">
+                  <label for="jenis_kelamin">Jenis Kelamin</label>
+                  <div class="radio-group horizontal">
+                    <label class="radio-label">
+                      <input
+                        type="radio"
+                        name="jenis_kelamin"
+                        value="Laki-laki"
+                        checked
+                      />
+                      <span class="radio-custom"></span>
+                      Laki-laki
+                    </label>
+                    <label class="radio-label">
+                      <input
+                        type="radio"
+                        name="jenis_kelamin"
+                        value="Perempuan"
+                      />
+                      <span class="radio-custom"></span>
+                      Perempuan
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="provinsi">Provinsi (Sesuai KTP) *</label>
+                  <select id="provinsi" name="provinsi" required>
+                    <option value="">Pilih Provinsi</option>
+                    <option value="jawa_tengah">Jawa Tengah</option>
+                    <option value="jawa_barat">Jawa Barat</option>
+                    <option value="jawa_timur">Jawa Timur</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="kota">Kota/Kabupaten (Sesuai KTP) *</label>
+                  <select id="kota" name="kota" required>
+                    <option value="">Pilih Kota/Kabupaten</option>
+                    <option value="brebes">Brebes</option>
+                    <option value="banyumas">Banyumas</option>
+                    <option value="tegal">Tegal</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="kecamatan">Kecamatan (Sesuai KTP) *</label>
+                  <select id="kecamatan" name="kecamatan" required>
+                    <option value="">Pilih Kecamatan</option>
+                    <option value="bumiayu">Bumiayu</option>
+                    <option value="paguyangan">Paguyangan</option>
+                    <option value="sirampog">Sirampog</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="kelurahan">Kelurahan (Sesuai KTP) *</label>
+                  <select id="kelurahan" name="kelurahan" required>
+                    <option value="">Pilih Kelurahan</option>
+                    <option value="kalierang">Kalierang</option>
+                    <option value="kaliputih">Kaliputih</option>
+                    <option value="sipedang">Sipedang</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="alamat">Alamat *</label>
+                  <textarea
+                    id="alamat"
+                    name="alamat"
+                    rows="3"
+                    required
+                  ></textarea>
+                  <small class="input-info"
+                    >Isikan alamat sesuai dengan alamat pada KTP</small
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="username">Username *</label>
+                  <input type="text" id="username" name="username" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="password">Password *</label>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="confirm_password">Ketik Ulang Password *</label>
+                  <input
+                    type="password"
+                    id="confirm_password"
+                    name="confirm_password"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Informasi dan Submit -->
+            <div class="form-footer">
+              <div class="info-box">
+                <p>
+                  <strong>1</strong> Verifikasi pendaftaran akun akan dilakukan
+                  pada jam kerja pukul 08:00 - 16:00 WIB.
+                </p>
+              </div>
+
+              <button type="submit" class="submit-btn">
+                <strong>2</strong> SUBMIT
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Layanan Pendakian Gunung Slamet</h3>
+            <div class="contact-info">
+              <div class="contact-item">
+                <strong>+ (62) 857 2188 8664</strong>
+              </div>
+              <div class="contact-item">
+                <p>Perlu bantuan?</p>
+                <a href="mailto:info@gunungslamet.com">info@gunungslamet.com</a>
+              </div>
+            </div>
+            <div class="social-media">
+              <p>Ikuti kami di sosial media</p>
+              <div class="social-icons">
+                <a href="#" class="social-icon">📘</a>
+                <a href="#" class="social-icon">📷</a>
+                <a href="#" class="social-icon">🐦</a>
+                <a href="#" class="social-icon">📹</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h4>Tautan Terkait</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="simaksi.html">Simaksi</a></li>
+              <li><a href="panduan-booking.html">Panduan Booking</a></li>
+              <li><a href="registrasi.html">Registrasi</a></li>
+              <li><a href="#">Masuk/Daftar</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Dukungan</h4>
+            <ul class="footer-links">
+              <li><a href="#">Pendaftaran Pendakian</a></li>
+              <li><a href="#">Kementrian LHK</a></li>
+              <li><a href="#">Kementrian PANRB</a></li>
+              <li><a href="#">KKP</a></li>
+              <li><a href="#">KOMINFO</a></li>
+              <li><a href="#">BAPPENAS</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Layanan Lainnya</h4>
+            <ul class="footer-links">
+              <li><a href="#">Kementrian Pertanian</a></li>
+              <li><a href="#">Sekretariat Negara</a></li>
+              <li><a href="#">Kemenko Perekonomian</a></li>
+              <li><a href="#">Kantor Staf Presiden</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-bottom-content">
+            <p>
+              &copy; 2025 Gunung Slamet National Park - All rights reserved.
+            </p>
+            <div class="footer-bottom-links">
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+              <a href="#">Change language to English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/registrasi.js"></script>
+  </body>
+</html>

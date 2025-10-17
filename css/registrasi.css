@@ -1,0 +1,364 @@
+/* Registrasi Main Styles */
+.registrasi-main {
+  margin-top: 80px;
+  padding: 40px 0;
+  background: #f8f9fa;
+  min-height: calc(100vh - 80px);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.breadcrumb a {
+  color: #4caf50;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+  color: #2d5016;
+}
+
+.breadcrumb .current {
+  color: #2d5016;
+  font-weight: 500;
+}
+
+/* Registrasi Container */
+.registrasi-container {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.registrasi-header {
+  background: linear-gradient(135deg, #2d5016 0%, #1a3310 100%);
+  color: white;
+  padding: 30px 40px;
+  text-align: center;
+}
+
+.registrasi-header h1 {
+  font-size: 2.2rem;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Form Styles */
+.registrasi-form {
+  padding: 40px;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.form-section h2 {
+  font-size: 1.3rem;
+  color: #2d5016;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Radio Group */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radio-group.horizontal {
+  flex-direction: row;
+  gap: 20px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #555;
+}
+
+.radio-label input[type="radio"] {
+  display: none;
+}
+
+.radio-custom {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #4caf50;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.radio-custom::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4caf50;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.3s ease;
+}
+
+.radio-label input[type="radio"]:checked + .radio-custom::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Form Grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #2d5016;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+/* File Upload */
+.file-upload {
+  position: relative;
+}
+
+.file-upload input[type="file"] {
+  position: absolute;
+  left: -9999px;
+}
+
+.file-label {
+  display: block;
+  padding: 12px 15px;
+  border: 2px dashed #4caf50;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(76, 175, 80, 0.05);
+}
+
+.file-label:hover {
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.file-text {
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.file-info {
+  color: #666;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Input Info */
+.input-info {
+  color: #666;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Form Footer */
+.form-footer {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #e9ecef;
+  text-align: center;
+}
+
+.info-box {
+  background: #e8f5e8;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-left: 4px solid #4caf50;
+}
+
+.info-box p {
+  margin: 0;
+  color: #2d5016;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.info-box strong {
+  color: #4caf50;
+  font-size: 1.1rem;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+  background: linear-gradient(135deg, #45a049, #3d8b40);
+}
+
+.submit-btn strong {
+  font-size: 1.2rem;
+}
+
+/* Active Nav Link */
+.nav-btn.active {
+  background: #4caf50 !important;
+  color: white !important;
+  border-color: #4caf50 !important;
+}
+
+.navbar.scrolled .nav-btn.active {
+  background: #4caf50 !important;
+  color: white !important;
+  border-color: #4caf50 !important;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .registrasi-form {
+    padding: 30px;
+  }
+
+  .form-grid {
+    gap: 25px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .registrasi-main {
+    margin-top: 70px;
+    padding: 20px 0;
+  }
+
+  .registrasi-header {
+    padding: 25px 20px;
+  }
+
+  .registrasi-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .registrasi-form {
+    padding: 25px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .form-section h2 {
+    font-size: 1.2rem;
+  }
+
+  .radio-group.horizontal {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .breadcrumb {
+    font-size: 0.8rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .registrasi-header {
+    padding: 20px 15px;
+  }
+
+  .registrasi-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .registrasi-form {
+    padding: 20px;
+  }
+
+  .form-section h2 {
+    font-size: 1.1rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 12px 20px;
+  }
+
+  .info-box {
+    padding: 15px;
+  }
+
+  .info-box p {
+    font-size: 0.9rem;
+  }
+}

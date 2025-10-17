@@ -1,0 +1,397 @@
+/* Panduan Booking Hero Section */
+.booking-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1464822759844-d1503da2fce4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80")
+      no-repeat center center/cover;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin-top: 70px;
+}
+
+.booking-hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+  font-weight: 700;
+}
+
+.booking-hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+.btn-primary:hover {
+  background: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #2d5016;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #2d5016;
+  border-color: #2d5016;
+}
+
+.btn-outline:hover {
+  background: #2d5016;
+  color: white;
+}
+
+.btn-large {
+  padding: 15px 40px;
+  font-size: 1.1rem;
+}
+
+/* Main Content Layout */
+.booking-main {
+  padding: 60px 0;
+  background: #f8f9fa;
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Left Column - Panduan Booking */
+.left-column {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+}
+
+.guide-section .section-title {
+  font-size: 1.8rem;
+  color: #2d5016;
+  margin-bottom: 30px;
+  font-weight: 700;
+  text-align: left;
+  border-bottom: 3px solid #4caf50;
+  padding-bottom: 10px;
+}
+
+.guide-item {
+  margin-bottom: 25px;
+}
+
+.guide-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.step-icon {
+  background: #4caf50;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.step-content h3 {
+  font-size: 1.3rem;
+  color: #2d5016;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.step-content p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Right Column - Syarat & Ketentuan */
+.right-column {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+}
+
+.requirements-section .section-title {
+  font-size: 1.8rem;
+  color: #2d5016;
+  margin-bottom: 30px;
+  font-weight: 700;
+  text-align: left;
+  border-bottom: 3px solid #4caf50;
+  padding-bottom: 10px;
+}
+
+.requirements-category {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.requirements-category:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.requirements-category h3 {
+  font-size: 1.2rem;
+  color: #2d5016;
+  margin-bottom: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.requirements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.requirements-list li {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.requirements-list li::before {
+  content: "✓";
+  color: #4caf50;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.important-notes {
+  background: #e8f5e8;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 30px;
+  border-left: 4px solid #4caf50;
+}
+
+.important-notes h3 {
+  font-size: 1.2rem;
+  color: #2d5016;
+  margin-bottom: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notes-content p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.notes-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* CTA Section */
+.booking-cta {
+  background: linear-gradient(135deg, #2d5016 0%, #1a3310 100%);
+  border-radius: 15px;
+  padding: 50px;
+  text-align: center;
+  color: white;
+  margin-top: 50px;
+}
+
+.cta-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Active Nav Link */
+.nav-link.active {
+  color: #c8e6c9 !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.navbar.scrolled .nav-link.active {
+  color: #4caf50 !important;
+  background: rgba(76, 175, 80, 0.1) !important;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .booking-layout {
+    gap: 30px;
+  }
+
+  .left-column,
+  .right-column {
+    padding: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .booking-hero {
+    height: 40vh;
+    margin-top: 60px;
+  }
+
+  .booking-hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .booking-hero-content p {
+    font-size: 1.1rem;
+  }
+
+  .booking-main {
+    padding: 40px 0;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .left-column,
+  .right-column {
+    padding: 25px;
+  }
+
+  .guide-section .section-title,
+  .requirements-section .section-title {
+    font-size: 1.5rem;
+  }
+
+  .guide-step {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .step-icon {
+    align-self: center;
+  }
+
+  .booking-cta {
+    padding: 30px;
+  }
+
+  .cta-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero-buttons,
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 250px;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .booking-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .booking-hero-content p {
+    font-size: 1rem;
+  }
+
+  .left-column,
+  .right-column {
+    padding: 20px;
+  }
+
+  .guide-section .section-title,
+  .requirements-section .section-title {
+    font-size: 1.3rem;
+  }
+
+  .step-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .requirements-category h3 {
+    font-size: 1.1rem;
+  }
+
+  .booking-cta {
+    padding: 25px 20px;
+  }
+
+  .cta-content h2 {
+    font-size: 1.5rem;
+  }
+}
